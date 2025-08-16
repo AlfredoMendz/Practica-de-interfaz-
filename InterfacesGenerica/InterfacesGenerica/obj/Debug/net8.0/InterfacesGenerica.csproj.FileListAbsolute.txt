@@ -1,0 +1,14 @@
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\InterfacesGenerica\InterfacesGenerica\bin\Debug\net8.0\InterfacesGenerica.exe
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\InterfacesGenerica\InterfacesGenerica\bin\Debug\net8.0\InterfacesGenerica.deps.json
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\InterfacesGenerica\InterfacesGenerica\bin\Debug\net8.0\InterfacesGenerica.runtimeconfig.json
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\InterfacesGenerica\InterfacesGenerica\bin\Debug\net8.0\InterfacesGenerica.dll
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\InterfacesGenerica\InterfacesGenerica\bin\Debug\net8.0\InterfacesGenerica.pdb
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\InterfacesGenerica\InterfacesGenerica\obj\Debug\net8.0\InterfacesGenerica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\InterfacesGenerica\InterfacesGenerica\obj\Debug\net8.0\InterfacesGenerica.AssemblyInfoInputs.cache
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\InterfacesGenerica\InterfacesGenerica\obj\Debug\net8.0\InterfacesGenerica.AssemblyInfo.cs
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\InterfacesGenerica\InterfacesGenerica\obj\Debug\net8.0\InterfacesGenerica.csproj.CoreCompileInputs.cache
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\InterfacesGenerica\InterfacesGenerica\obj\Debug\net8.0\InterfacesGenerica.dll
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\InterfacesGenerica\InterfacesGenerica\obj\Debug\net8.0\refint\InterfacesGenerica.dll
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\InterfacesGenerica\InterfacesGenerica\obj\Debug\net8.0\InterfacesGenerica.pdb
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\InterfacesGenerica\InterfacesGenerica\obj\Debug\net8.0\InterfacesGenerica.genruntimeconfig.cache
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\InterfacesGenerica\InterfacesGenerica\obj\Debug\net8.0\ref\InterfacesGenerica.dll
